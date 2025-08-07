@@ -1,0 +1,65 @@
+# BTEQ-to-Airflow Translator - Requirements
+# Compatible versions tested together - Python 3.8+
+
+# Core Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Data Validation and Serialization
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# AWS Services
+boto3==1.34.34
+botocore==1.34.34
+
+# File Upload and Processing
+python-multipart==0.0.6
+aiofiles==23.2.1
+
+# WebSocket Support
+websockets==12.0
+
+# Template Engine (for DAG generation)
+jinja2==3.1.2
+
+# SQL Parsing and Processing
+sqlparse==0.4.4
+
+# Configuration Management
+python-dotenv==1.0.0
+
+# Data Processing (for generated Python scripts)
+pandas
+numpy
+
+# Database Connectivity (for generated scripts)
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+
+# Async Support
+asyncio==3.4.3
+
+# Date/Time Handling
+python-dateutil==2.8.2
+
+# JSON/YAML Processing
+pyyaml==6.0.1
+
+# HTTP Requests (for testing)
+requests==2.31.0
+
+# Logging and Monitoring
+structlog==23.2.0
+
+# File Compression (ZIP creation)
+# Built-in zipfile module used - no external dependency needed
+
+# Development and Testing
+pytest==7.4.4
+pytest-asyncio==0.21.1
+pytest-mock==3.12.0
+
+# Type Checking Support
+typing-extensions==4.9.0
+
