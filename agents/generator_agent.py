@@ -6,7 +6,7 @@ from generators.shell_generator import ShellGenerator
 from utils.logger import bteq_logger
 
 class GeneratorAgent:
-    """Agent responsible for generating scripts from classified tasks"""
+    """Agent for generating scripts from classified tasks"""
     
     def __init__(self):
         self.sql_generator = SQLGenerator()
